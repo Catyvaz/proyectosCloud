@@ -1,0 +1,25 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "year_published": 1960,
+      "genre": "Fiction"
+    },
+    {
+      "id": 3,
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "year_published": 1925,
+      "genre": "Classic"
+    },
+    {
+      "id": 4,
+      "title": "Manuelita",
+      "author": "Maria Elena Walsh",
+      "year_published": 1800,
+      "genre": "Infantil"
+    }
+  ]
+}
